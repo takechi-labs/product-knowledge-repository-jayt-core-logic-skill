@@ -3,7 +3,7 @@ sources:
   S1:
     name: "プロダクトナレッジのリポジトリ設計書"
     url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/プロダクトナレッジのリポジトリ設計書.md"
-    checked: "2026-12-27"
+    checked: "2026-12-28"
 ---
 
 # AIエージェントスキルの置き場の理由

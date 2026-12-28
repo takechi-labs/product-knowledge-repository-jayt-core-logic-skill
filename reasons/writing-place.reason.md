@@ -3,7 +3,7 @@ sources:
   S1:
     name: "プロダクトナレッジのリポジトリ設計書"
     url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/プロダクトナレッジのリポジトリ設計書.md"
-    checked: "2026-12-27"
+    checked: "2026-12-28"
 ---
 
 # どこに書くかの理由
@@ -15,6 +15,7 @@ sources:
 ### 0. 判断全体
 
 - （知見）「前提」「どこに書くか」の節を写した。（出典：S1）
+- （原因）AIエージェントが、個人の情報だからと自分で決めて、文書を置くのを止めた。（発生日：記録なし）
 
 ### 1. 見せてよい相手で、書くフォルダを決める
 
