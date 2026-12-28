@@ -2,7 +2,7 @@
 name: product-knowledge-repository-jayt-core-logic-skill
 description: "文脈: プロダクトナレッジのリポジトリ設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.2.0"
+  skill-version: "0.3.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -30,6 +30,7 @@ metadata:
 | clone する場所 | 親リポジトリを手元で使うとき、どこに何か所 clone し、プロジェクトからどう使うか | [clone-placement.md](references/clone-placement.md) | — | — |
 | 取引先の追加と終了 | 取引先を足すとき・取引先との取引が終わるとき、リポジトリと権限をどうするか | [client-lifecycle.md](references/client-lifecycle.md) | — | — |
 | AIエージェントスキルの置き場 | AIエージェントスキルに関わるものを書くとき、スキルリポジトリとプロダクトナレッジリポジトリのどちらに置くか | [skill-placement.md](references/skill-placement.md) | — | — |
+| 古くなった文書 | 文書の知識が古くなったとき・`_archived/` の文書に行き当たったとき、どの文書を、誰が決めて、どこへ移し、移した文書をどう読むか | [archived-documents.md](references/archived-documents.md) | `internal-folders.md`・`relations.md` | — |
 
 # このスキルの設計上の決まりごと
 
