@@ -27,7 +27,7 @@
 ```text
 {チーム名}-knowledgebase-shared/          社内だけ
 ├─ README.md         チームの入口
-├─ .metadata/        プログラムが読むファイル。スキルカタログ（skill-catalog.json）と、扱わないこと（out-of-scope.json）
+├─ .metadata/        プログラムが読むファイル。スキルカタログ（skill-catalog.json）と、扱わない情報（out-of-scope.json）
 ├─ .gitmodules
 ├─ project/          プロジェクトの目標と企画
 ├─ issue/            解決したい問題
