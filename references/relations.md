@@ -15,6 +15,7 @@
 | 書く文書 | 名前 | 指す相手 | 数 |
 |---|---|---|---|
 | Issue | `Project` | 関わる Project | いくつでも |
+| Issue | `Blocked by` | 先に解決する必要がある Issue | いくつでも |
 | Routine | `Project` | 関わる Project | いくつでも |
 | Log | `Project` | 関わる Project | いくつでも |
 | Log | `Issue` | 関わる Issue | いくつでも |
@@ -24,7 +25,7 @@
 | Deliverable | `前提` | 先に読む必要がある Deliverable | いくつでも |
 | Project | `Parent item` | 親の Project | 1つ |
 
-Project の側には、増えていく Issue・Routine・Log・Deliverable を並べない。Issue・Routine・Deliverable の側には、Log を並べない。
+Project の側には、増えていく Issue・Routine・Log・Deliverable を並べない。Issue・Routine・Deliverable の側には、Log を並べない。Issue どうしの依存は、止められている側にだけ `Blocked by` を書き、止めている側（Blocking）には並べない。
 
 ### 2. 「リレーション」の節には、相手がある名前だけを書く
 
