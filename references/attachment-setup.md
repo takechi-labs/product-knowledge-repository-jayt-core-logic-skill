@@ -30,7 +30,7 @@
 |---|---|
 | Default location for new attachments | In subfolder under current folder |
 | Subfolder name | `file` |
-| New link format | Relative path to file |
+| New link format | Path from current file（古い版と公式ヘルプでは Relative path to file） |
 | Use `[[Wikilinks]]` | オフ |
 
 ### 5. LFS で管理する画像と資料は、GitHub の画面では表示されないものとして扱う

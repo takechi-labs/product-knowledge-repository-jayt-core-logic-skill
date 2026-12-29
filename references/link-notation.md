@@ -43,4 +43,4 @@
 ## 道具
 
 - 答え方1：Obsidian では、設定「ファイルとリンク」の「Use Wikilinks」をオフにすると、`[[` と打って候補から選んだリンクが、標準の記法で入る。
-- 答え方2：Obsidian では、同じ設定の「New link format」を「Relative path to file」にすると、候補から選んだリンクが相対パスで入る。
+- 答え方2：Obsidian では、同じ設定の「New link format」を「Path from current file」（古い版と公式ヘルプでは「Relative path to file」）にすると、候補から選んだリンクが相対パスで入る。
