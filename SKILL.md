@@ -2,7 +2,7 @@
 name: product-knowledge-repository-jayt-core-logic-skill
 description: "文脈: プロダクトナレッジのリポジトリ設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.19.1"
+  skill-version: "0.20.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -16,6 +16,7 @@ metadata:
 | 権限 | プロダクトナレッジリポジトリの権限を決めるとき、社内のメンバーと取引先に、どのフォルダを読み書きさせ、GitHub でどう設定するか | [access-rights.md](references/access-rights.md) | — | — |
 | どこに書くか | 知識を書くとき、見せてよい相手ごとに、どのフォルダに書くか | [writing-place.md](references/writing-place.md) | — | — |
 | 社内の知識のフォルダ | 社内の知識を書くとき、どのフォルダに置き、ファイル名をどう付けるか | [internal-folders.md](references/internal-folders.md) | — | — |
+| スケジュールの置き場 | スケジュールを書きたいとき、どの文書に書くか | [schedule-place.md](references/schedule-place.md) | `body-sections.md` | — |
 | リレーション | 文書どうしを概念として結びつけるとき、どの名前で、どちらの文書に、どう書くか | [relations.md](references/relations.md) | `tag-or-property.md`・`link-notation.md` | — |
 | ファイルの先頭のプロパティ | 文書に、形式・状態・日付などの情報を持たせるとき、フォルダごとに、どのプロパティに、どんな値を書くか | [properties.md](references/properties.md) | `tag-placement.md`・`tag-or-property.md` | — |
 | 本文の節 | `project/`・`issue/`・`routine/` の文書の本文を書くとき、どの節を、どの順で置くか | [body-sections.md](references/body-sections.md) | `heading-levels.md` | — |
