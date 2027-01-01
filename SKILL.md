@@ -2,7 +2,7 @@
 name: product-knowledge-repository-jayt-core-logic-skill
 description: "文脈: プロダクトナレッジのリポジトリ設計。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.21.0"
+  skill-version: "0.22.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -22,7 +22,7 @@ metadata:
 | ファイルの先頭のプロパティ | 文書に、形式・状態・日付などの情報を持たせるとき、フォルダごとに、どのプロパティに、どんな値を書くか | [properties.md](references/properties.md) | `tag-placement.md`・`tag-or-property.md` | — |
 | 本文の節 | `project/`・`issue/`・`routine/` の文書の本文を書くとき、どの節を、どの順で置くか | [body-sections.md](references/body-sections.md) | `heading-levels.md` | — |
 | 題と大見出しの階層 | マークダウンの文書を書く・直すとき、題をどこに書き、大見出しをどの階層から始めるか | [heading-levels.md](references/heading-levels.md) | — | — |
-| リンクの記法 | マークダウンの文書から別の文書やファイルへリンクするとき、どの記法で書き、相手をどう指すか | [link-notation.md](references/link-notation.md) | — | — |
+| リンクの記法 | マークダウンの文書から、別の文書やファイル、文書の中の見出しへリンクするとき、どの記法で書き、相手をどう指すか | [link-notation.md](references/link-notation.md) | — | — |
 | タグの置き場 | マークダウンの文書にタグを付けるとき、frontmatter と本文のどちらに、どう書くか | [tag-placement.md](references/tag-placement.md) | — | — |
 | タグとプロパティの使い分け | マークダウンの文書に分類や状態などの情報を持たせるとき、タグ・プロパティ・リンクのどれで持たせるか | [tag-or-property.md](references/tag-or-property.md) | — | — |
 | README の役割 | プロダクトナレッジリポジトリの README を書くとき、置く場所ごとに、何を書き、何を書かないか | [readme-roles.md](references/readme-roles.md) | — | — |
